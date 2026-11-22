@@ -67,40 +67,6 @@ GenerateClassCluster=0
 DocumentUniqueId=SXPKJGQG
 
 [Document2]
-DocumentPath=Generator.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=BOPYSGMJ
-
-[Document3]
-DocumentPath=Pulse_to_DC_converter.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=2
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=KJMIRDNF
-
-[Document4]
 DocumentPath=Movie_Freq_Stabilizer.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -117,7 +83,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=SKIMDQYM
 
-[Document5]
+[Document3]
 DocumentPath=Movie_Freq_Stabilizer.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -134,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=FFIHBYAO
 
-[Document6]
+[Document4]
 DocumentPath=Movie_Freq_Stabilizer.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -150,6 +116,38 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BDUQBPAV
+
+[Parameter1]
+Name=Title2str
+Value=для перезаписи на видео
+
+[Parameter2]
+Name=Title1str
+Value=Стабилизатор частоты проекции кинофильмов
+
+[Parameter3]
+Name=DocumentType
+Value=Схема электрическая принципиальная
+
+[Parameter4]
+Name=DevelopedBy
+Value=Абрамов А.Д.
+
+[Parameter5]
+Name=CompanyName3
+Value=Группа СМ5-52Б
+
+[Parameter6]
+Name=CompanyName2
+Value=Кафедра СМ5
+
+[Parameter7]
+Name=CompanyName1
+Value=МГТУ им. Н.Э. Баумана
+
+[Parameter8]
+Name=CheckedBy
+Value=Перов А.Ю.
 
 [Configuration1]
 Name=Sources
@@ -1111,58 +1109,16 @@ NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
 [LibraryUpdateOptions]
-SelectedOnly=0
+SelectedOnly=1
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
 ComponentLibIdentifierKind0=Library Name And Type
 ComponentLibraryIdentifier0=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID0=74HC00D
-ComponentSymbolReference0=74HC00D
+ComponentDesignItemID0=LM311DR
+ComponentSymbolReference0=LM311DR
 ComponentUpdate0=1
 ComponentIsDeviceSheet0=0
-ComponentLibIdentifierKind1=Library Name And Type
-ComponentLibraryIdentifier1=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID1=74HCU04D
-ComponentSymbolReference1=74HCU04D
-ComponentUpdate1=1
-ComponentIsDeviceSheet1=0
-ComponentLibIdentifierKind2=Library Name And Type
-ComponentLibraryIdentifier2=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID2=Capacitor
-ComponentSymbolReference2=Capacitor
-ComponentUpdate2=1
-ComponentIsDeviceSheet2=0
-ComponentLibIdentifierKind3=Library Name And Type
-ComponentLibraryIdentifier3=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID3=Capacitor_pol
-ComponentSymbolReference3=Capacitor_pol
-ComponentUpdate3=1
-ComponentIsDeviceSheet3=0
-ComponentLibIdentifierKind4=Library Name And Type
-ComponentLibraryIdentifier4=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID4=Connector_2pin
-ComponentSymbolReference4=Connector_2pin
-ComponentUpdate4=1
-ComponentIsDeviceSheet4=0
-ComponentLibIdentifierKind5=Library Name And Type
-ComponentLibraryIdentifier5=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID5=Connector_3pin
-ComponentSymbolReference5=Connector_3pin
-ComponentUpdate5=1
-ComponentIsDeviceSheet5=0
-ComponentLibIdentifierKind6=Library Name And Type
-ComponentLibraryIdentifier6=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID6=LM311DR
-ComponentSymbolReference6=LM311DR
-ComponentUpdate6=1
-ComponentIsDeviceSheet6=0
-ComponentLibIdentifierKind7=Library Name And Type
-ComponentLibraryIdentifier7=Movie_Freq_Stabilizer.SchLib
-ComponentDesignItemID7=Resistor
-ComponentSymbolReference7=Resistor
-ComponentUpdate7=1
-ComponentIsDeviceSheet7=0
 FullReplace=1
 UpdateDesignatorLock=1
 UpdatePartIDLock=1
@@ -1176,67 +1132,19 @@ RemoveParameters=0
 AddModels=1
 RemoveModels=1
 UpdateCurrentModels=1
-ParameterName0=Case
+ParameterName0=Comment
 ParameterUpdate0=1
-ParameterName1=Comment
+ParameterName1=Component Kind
 ParameterUpdate1=1
-ParameterName2=Component Kind
+ParameterName2=Description
 ParameterUpdate2=1
-ParameterName3=Description
+ParameterName3=Library Reference
 ParameterUpdate3=1
-ParameterName4=Dielectric
-ParameterUpdate4=1
-ParameterName5=ESR
-ParameterUpdate5=1
-ParameterName6=Library Reference
-ParameterUpdate6=1
-ParameterName7=Power
-ParameterUpdate7=1
-ParameterName8=Temp
-ParameterUpdate8=1
-ParameterName9=Tolerance
-ParameterUpdate9=1
-ParameterName10=URL
-ParameterUpdate10=1
-ParameterName11=Value
-ParameterUpdate11=1
-ParameterName12=Value1
-ParameterUpdate12=1
-ParameterName13=Value2
-ParameterUpdate13=1
-ParameterName14=Value3
-ParameterUpdate14=1
-ParameterName15=ValueDescription
-ParameterUpdate15=1
-ParameterName16=ValueManufacturer
-ParameterUpdate16=1
-ParameterName17=ValueManufacturerPartNumber
-ParameterUpdate17=1
-ParameterName18=ValueType
-ParameterUpdate18=1
 ModelTypeGroup0=PCBLIB
 ModelTypeUpdate0=1
 ModelType0=PCBLIB
-ModelName0=0603_CAP
+ModelName0=SOIC-8
 ModelUpdate0=1
-ModelType1=PCBLIB
-ModelName1=0603_RES
-ModelUpdate1=1
-ModelType2=PCBLIB
-ModelName2=0607_ELECTR_CAP
-ModelUpdate2=1
-ModelType3=PCBLIB
-ModelName3=MR60PB-M
-ModelUpdate3=1
-ModelType4=PCBLIB
-ModelName4=SO14
-ModelUpdate4=1
-ModelType5=PCBLIB
-ModelName5=SOIC-8
-ModelUpdate5=1
-ModelType6=PCBLIB
-ModelName6=XT30PW-M
-ModelUpdate6=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
