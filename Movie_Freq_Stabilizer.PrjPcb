@@ -50,7 +50,7 @@ PrefsVaultGUID=
 PrefsRevisionGUID=
 
 [Document1]
-DocumentPath=Connectors_and_FPD.SchDoc
+DocumentPath=Schematic.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -117,37 +117,41 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BDUQBPAV
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Movie_Freq_Stabilizer\Design Rule Check - Movie_Freq_Stabilizer.html
+DItemRevisionGUID=
+
 [Parameter1]
-Name=Title2str
-Value=для перезаписи на видео
+Name=CheckedBy
+Value=Перов А.Ю.
 
 [Parameter2]
-Name=Title1str
-Value=Стабилизатор частоты проекции кинофильмов
-
-[Parameter3]
-Name=DocumentType
-Value=Схема электрическая принципиальная
-
-[Parameter4]
-Name=DevelopedBy
-Value=Абрамов А.Д.
-
-[Parameter5]
-Name=CompanyName3
-Value=Группа СМ5-52Б
-
-[Parameter6]
-Name=CompanyName2
-Value=Кафедра СМ5
-
-[Parameter7]
 Name=CompanyName1
 Value=МГТУ им. Н.Э. Баумана
 
+[Parameter3]
+Name=CompanyName2
+Value=Кафедра СМ5
+
+[Parameter4]
+Name=CompanyName3
+Value=Группа СМ5-52Б
+
+[Parameter5]
+Name=DevelopedBy
+Value=Абрамов А.Д.
+
+[Parameter6]
+Name=DocumentType
+Value=Схема электрическая принципиальная
+
+[Parameter7]
+Name=Title1str
+Value=Стабилизатор частоты проекции кинофильмов
+
 [Parameter8]
-Name=CheckedBy
-Value=Перов А.Ю.
+Name=Title2str
+Value=для перезаписи на видео
 
 [Configuration1]
 Name=Sources
