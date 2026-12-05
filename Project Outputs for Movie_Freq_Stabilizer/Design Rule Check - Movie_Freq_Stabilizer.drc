@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
-PCB File : C:\Users\Andrey\Documents\Altium\Movie_Freq_Stabilizer\Movie_Freq_Stabilizer.PcbDoc
-Date     : 04.12.2026
-Time     : 0:16:27
+PCB File : C:\Users\andrey\Desktop\курсач\project\Movie_Freq_Stabilizer.PcbDoc
+Date     : 05.12.2026
+Time     : 13:30:41
 
 Processing Rule : Clearance Constraint (Gap=0.2mm) (All),(All)
 Rule Violations :0
@@ -51,4 +51,4 @@ Rule Violations :0
 
 Violations Detected : 0
 Waived Violations : 0
-Time Elapsed        : 00:00:00
+Time Elapsed        : 00:00:01
