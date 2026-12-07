@@ -117,8 +117,50 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BDUQBPAV
 
+[Document5]
+DocumentPath=Movie_Freq_Stabilizer.IntLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document6]
+DocumentPath=Project Outputs for Movie_Freq_Stabilizer\Movie_Freq_Stabilizer.PCBDwf
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=PWTEAIMT
+
 [GeneratedDocument1]
 DocumentPath=Project Outputs for Movie_Freq_Stabilizer\Design Rule Check - Movie_Freq_Stabilizer.html
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=Документация\Movie_Freq_Stabilizer.PcbDoc.pdf
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Документация\Movie_Freq_StabilizerСБ.PcbDoc.pdf
 DItemRevisionGUID=
 
 [Parameter1]
@@ -152,6 +194,14 @@ Value=Стабилизатор частоты проекции кинофиль�
 [Parameter8]
 Name=Title2str
 Value=для перезаписи на видео
+
+[Parameter9]
+Name=Папка для сохранения графической документации
+Value=Документация
+
+[Parameter10]
+Name=Папка для сохранения текстовой документации
+Value=Документация
 
 [Configuration1]
 Name=Sources
@@ -527,6 +577,16 @@ OutputName10=Report Single Pin Nets
 OutputDocumentPath10=
 OutputVariantName10=[No Variations]
 OutputDefault10=0
+OutputType11=BoardAssistant
+OutputName11=BoardAssistant text documents
+OutputDocumentPath11=
+OutputVariantName11=[No Variations]
+OutputDefault11=0
+OutputType12=BoardAssistantTools
+OutputName12=BoardAssistantTools Html BOM
+OutputDocumentPath12=
+OutputVariantName12=[No Variations]
+OutputDefault12=0
 
 [OutputGroup7]
 Name=Other Outputs
